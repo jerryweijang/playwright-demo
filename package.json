@@ -1,0 +1,22 @@
+{
+  "name": "playwright-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:html": "playwright test --reporter=html",
+    "test:all": "playwright test --reporter=line,html",
+    "star:repo": "playwright test tests/github-star.spec.ts --project=chromium --reporter=line,html",
+    "ecs:perf": "playwright test tests/ecs-introduction.perf.spec.ts --project=chromium --reporter=line",
+    "ecs:report": "node scripts/render-ecs-report.js",
+    "ecs:perf:report": "npm run ecs:perf && npm run ecs:report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.1"
+  }
+}
